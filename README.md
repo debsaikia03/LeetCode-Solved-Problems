@@ -944,6 +944,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1390-average-selling-price](https://github.com/debsaikia03/LeetCode-Solved-Problems/tree/master/1390-average-selling-price) |
 | [1415-students-and-examinations](https://github.com/debsaikia03/LeetCode-Solved-Problems/tree/master/1415-students-and-examinations) |
 | [1509-replace-employee-id-with-the-unique-identifier](https://github.com/debsaikia03/LeetCode-Solved-Problems/tree/master/1509-replace-employee-id-with-the-unique-identifier) |
+| [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/debsaikia03/LeetCode-Solved-Problems/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 | [1683-invalid-tweets](https://github.com/debsaikia03/LeetCode-Solved-Problems/tree/master/1683-invalid-tweets) |
 | [1724-customer-who-visited-but-did-not-make-any-transactions](https://github.com/debsaikia03/LeetCode-Solved-Problems/tree/master/1724-customer-who-visited-but-did-not-make-any-transactions) |
 | [1801-average-time-of-process-per-machine](https://github.com/debsaikia03/LeetCode-Solved-Problems/tree/master/1801-average-time-of-process-per-machine) |
